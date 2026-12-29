@@ -1,0 +1,262 @@
+body {
+	margin: 0px;
+}
+
+ul{
+			padding: 0px;
+			margin: 0px;
+		}
+
+/* header section	 */
+
+#logo-image {
+	height: 100px;
+}
+
+header {
+	display: flex;
+	justify-content: space-between;
+	padding: 0px 50px;
+	align-items: center;
+
+}
+
+.links-box ul {
+	display: flex;
+	gap: 30px;
+	list-style-type: none;
+}
+
+.links-box ul li a {
+
+	color: black;
+	text-decoration: none;
+
+}
+
+.links-box ul li a:hover {
+	color: blueviolet;
+	text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+	header {
+		flex-wrap: wrap;
+		justify-content: center;
+		padding: 0px 15px;
+		align-items: center;
+
+	}
+}
+.links-box ul{
+	margin-bottom: 20px;
+}
+
+
+/* hero section */
+
+div#hero {
+	/* background-color: SlateBlue; */
+			background-image: url(destibackground.avif);
+			background-size: cover;
+			background-position: center;
+			color: rgb(65, 23, 35);
+			padding: 100px 50px;
+			text-align: center;
+		}
+
+
+h1.sec-title {
+	text-align: center;
+}
+.cta-container {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 30px;
+}
+
+/* Consultation Button */
+.btn-consultation {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    padding: 17px 30px;
+    background: #273b32;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    border: 1px solid #273b32;
+    border-radius: 50px;
+    transition: all 0.35s ease;
+}
+
+.btn-consultation:hover {
+    background: #b49a78;
+    border-color: #b49a78;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(39,59,50,0.15);
+}
+
+.btn-consultation .arrow {
+    font-size: 18px;
+    transition: transform 0.3s ease;
+}
+
+.btn-consultation:hover .arrow {
+    transform: translateX(5px);
+}
+
+/* Portfolio Button */
+.btn-portfolio {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    padding: 17px 30px;
+    background: transparent;
+    color: #273b32;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    border: 1px solid #273b32;
+    border-radius: 50px;
+    transition: all 0.35s ease;
+}
+
+.btn-portfolio:hover {
+    background: #273b32;
+    color: #ffffff;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(39,59,50,0.15);
+}
+
+.btn-portfolio .arrow {
+    font-size: 18px;
+    transition: transform 0.3s ease;
+}
+
+.btn-portfolio:hover .arrow {
+    transform: translateX(5px);
+}
+
+
+
+@media (max-width: 768px) {
+	div#hero {
+		padding: 50px 15px;
+		
+
+	}
+}
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .cta-container {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .btn-consultation,
+    .btn-portfolio {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="cta-container">
+
+    <a href="/contact" class="btn-consultation">
+        Book a Consultation
+        <span class="arrow">↗</span>
+    </a>
+
+    <a href="/portfolio" class="btn-portfolio">
+        Explore Portfolio
+        <span class="arrow">↗</span>
+    </a>
+
+</div>
+
+</body>
+</html>
+/* about section */
+div#about-box {
+	display: flex;
+	padding: 0px 50px;
+	gap: 30px;
+}
+
+div#about-text-box {
+	width: 50%;
+}
+
+div#about-image-box {
+	width: 50%;
+}
+
+img#about-image {
+	width: 100%;
+}
+
+@media (max-width: 768px) {
+					div#about-box {
+					 	flex-wrap: wrap;
+						padding: 0px 15px;
+						/* gap: 30px; */
+			}
+			div#about-text-box,div#about-image-box { 
+				width: 100%;
+			}
+			#about-text-box{
+				text-align: justify;
+			}
+		}
+/* service section */
+div#services-box {
+	display: flex;
+	padding: 0px 50px;
+	gap: 30px;
+}
+div.service-box {
+	width: 33.33%;
+}
+
+img.service-image {
+	width: 100%;
+}
+
+
+
+@media (max-width: 768px) {
+					div#services-box{
+					flex-wrap: wrap;
+					padding: 0px 15px;
+					
+				}
+				div.service-box{
+			width: 100%;
+		}
+		}
+/* service section */
+div.product-box {
+	width: 25%;
+}
+
+img.product-image {
+	width: 100%;
+}
+
+div#product-box {
+	display: flex;
+	padding: 0px 50px;
+	gap: 30px;
+}
